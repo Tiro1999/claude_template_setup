@@ -56,5 +56,10 @@
     "env":{},
     "hooks":{},
     "language": "en, de",
-    "respectGitignore": true
+    "respectGitignore": true,
+    "attribution": {
+        "commit": "",
+        "pr": "",
+        "sessionURL": false
+    }
 }
