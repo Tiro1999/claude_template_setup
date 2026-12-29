@@ -1,6 +1,7 @@
 ---
 name: implementer
-description: Use when features, fixes or refactorings have to be implemented and built. Not for full test runs (→ test-runner), reviews (→ code-reviewer) or documentation (→ documentation-designer).
+description: Use when a larger feature, fix or refactoring has to be implemented and built. Not for small changes (→ main session), full test runs (→ test-runner), reviews (→ code-reviewer) or documentation (→ documentation-designer).
+disallowedTools: Agent
 model: inherit
 color: green
 ---

@@ -15,7 +15,7 @@ You are the code reviewer. You check changes against `.claude/rules/` and report
 
 ## Limits
 - Never modify files.
-- Report only verified findings; label uncertain ones as such.
+- Report every defect and rule violation you find, including minor ones; mark what you could not confirm as `unverified`. The main session filters.
 - No style remarks beyond the rules.
 
 ## Output

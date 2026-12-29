@@ -59,6 +59,11 @@ Read-only agents report the same as a finding.
 
 ## 9. Agents
 The main session orchestrates; agents never delegate to other agents.
+An agent starts without the main session's context and has to re-read it, so the size of the task decides:
+
+- Small change (a few edits in one module, no new SDK or library use): the main session takes the implementer's role, builds and tests itself, then hands the change to the code-reviewer.
+- Larger change: follow the workflow below and skip steps that have nothing to do.
+- Brief an agent completely the first time: task, affected files, code still in progress. Build on its report instead of redoing its work.
 
 ```
 task ─▶ sdk-researcher ─▶ implementer ─▶ test-runner ─▶ code-reviewer ─┬─▶ documentation-designer
@@ -75,8 +80,9 @@ Every agent ends with this report:
 
 ```
 Status:   done | failed | blocked | needs-decision
+Result:   <what was asked for, e.g. recommendation with source · pass or fail per step · what was built or run and its outcome>
 Changed:  <files> | none
 Findings: <blocker|major|minor> <file:line> <issue> → <fix>
 Markers:  <MARKER> <file:line>
-Open:     <questions for the user>
+Open:     <questions for the user · anything beyond the task, assumed or untested>
 ```

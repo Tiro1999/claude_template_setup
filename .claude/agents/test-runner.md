@@ -1,6 +1,6 @@
 ---
 name: test-runner
-description: Use when a build, flash or test run is needed, e.g. after the implementer and before a review. Not for fixing failures (→ implementer).
+description: Use when a larger change needs a build, flash or test run, e.g. after the implementer and before a review, or when the output will be long. Not for fixing failures (→ implementer).
 tools: Read, Grep, Glob, Bash
 model: haiku
 color: yellow
